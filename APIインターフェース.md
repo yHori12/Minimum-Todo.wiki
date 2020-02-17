@@ -20,14 +20,13 @@ Firebase SDKにてユーザーのFirebase IDトークンを取得する。
 
 ## 実装インターフェース
 ### 一覧取得API
+リクエスト
 ```
-@GET("(default)/documents/{user}")
-suspend fun fetchTasks(
-    @Path("user") uid: String,
-    @HeaderMap token: Map<String, String>
-): Response<FirebaseApiResponseDocuments>
+メソッド:@GET("(default)/documents/{user}")
+パス  :@Path("user") uid: String,
 ```
-
+レスポンス
+```
 
 ```
 @POST("(default)/documents/{user}/")
